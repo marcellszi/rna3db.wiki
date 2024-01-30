@@ -28,7 +28,7 @@ $ scripts/generate_modifications_cache.py path/to/components.cif data/modificati
 ```
 
 # Extracing RNAs from PDB
-The next step is to parse the mmCIF files and extract all RNA chains. 
+The next step is to [parse](https://github.com/marcellszi/rna3db/wiki/Documentation#parse) the mmCIF files and extract all RNA chains. 
 
 ```sh
 $ python -m rna3db parse data/pdb_mmcif/mmcif_files output/parse.json
@@ -59,7 +59,7 @@ processor with 32 cores.
 
 
 # Filtering 
-This step can be performed prior to the homology search if you are not interested in the filtered chains's homology search. In any case, to filter a set of raw chains, you can run:
+This step can be performed prior to the homology search if you are not interested in the filtered chains's homology search. In any case, to [filter](https://github.com/marcellszi/rna3db/wiki/Documentation#filter) a set of raw chains, you can run:
 ```sh
 $ python rna3db filter output/parse.json output/filter.json
 ```
@@ -67,14 +67,14 @@ $ python rna3db filter output/parse.json output/filter.json
 # Clustering
 > **Note:** This step requires that you have the `.tbl` files produced by Infernal's cmscan. Please see the Homology step above.
 
-Once you have goine through the filtering step, you must cluster by both sequence and structure. To do this, you can run,
+Once you have gone through the filtering step, you must [cluster](https://github.com/marcellszi/rna3db/wiki/Documentation#cluster) by both sequence and structure. To do this, you can run,
 ```sh
 $ python rna3db cluster output/filter.json output/cluster.json --tbl_dir output/cmscans/
 ```
 where `output/cmscans` is your folder that contains all `.tbl` files used for homology. If RNA3DB cannot find MMseqs2, you may need to manually provide a path to the binary with the `--mmseqs_binary_path` flag.
 
 # Split
-The final step is to create a training/testing split. This can be done by running,
+The final step is to create a training/testing [split](https://github.com/marcellszi/rna3db/wiki/Documentation#split). This can be done by running,
 ```sh
 $ python -m rna3db split output/cluster.json output/split.json
 ```

@@ -1,6 +1,4 @@
-# RNA3DB Documentation
-
-## Table of Contents
+# Table of Contents
 - [Command line](#command-line)
   - [General Usage](#general-usage)
   - [Parse](#parse)
@@ -9,17 +7,17 @@
   - [Split](#split)
 
 
-## Command line
+# Command line
 This documentation provides details on the command-line arguments and options available in RNA3DB.
 
-### General Usage
+## General Usage
 ```sh
 $ python -m rna3db [--cpu <cpus>] <command> [<args>]
 
     --cpu <cpus>: Number of CPUs to use when able (optional)
 ```
 
-### Parse
+## Parse
 Parse mmCIF files and extract RNAs.
 
 ```sh
@@ -28,19 +26,19 @@ $ python -m rna3db parse <input> <output>
     <input>: Directory containing mmCIF files to parse.
     <output>: Output JSON file.
 ```
-#### Options
+### Options
 - `--nmr_resolution <float>`
 - Resolution to use for NMR structures.
 - **Default**: `float('inf')`
 
-### Filter
+## Filter
 Filter a JSON file based on various criteria.
 ```sh
 $ python -m rna3db filter <input> <output> [options]
     <input>: Input JSON file.
     <output>: Output JSON file.
 ```
-#### Options
+### Options
 - `--single_ratio_cutoff <float>`
     - Filter chains where a single nucleotide makes up more than this fraction of residues. 
     - **Default**: `0.8`
@@ -58,14 +56,14 @@ $ python -m rna3db filter <input> <output> [options]
     - Path to the filter log. The filter log shows which filters hit each sequence. 
     - **Optional**
 
-### Cluster
+## Cluster
 Cluster RNAs by sequence and structure similarity.
 ```sh
 $ python -m rna3db cluster <input> <output> [options]
     <input>: Input JSON file.
     <output>: Output JSON file.
 ```
-#### Options
+### Options
 - `--tbl_dir <path>`
     - Directory containing Infernal `.tbl` files.
     - **Not required when using `--only_sequence`**
@@ -103,14 +101,14 @@ $ python -m rna3db cluster <input> <output> [options]
     - Use only structure information.
     - **Mutually exclusive with `--only_sequence`**
 
-### Split
+## Split
 Split RNA data into training and test sets.
 ```sh
 $ python -m rna3db split <input> <output> [options]
     <input>: Input JSON file.
     <output>: Output JSON file.
 ```
-#### Options
+### Options
 - `--train_percentage <float>`
     - Percentage of data for the train set.
     - **Default**: `0.3`

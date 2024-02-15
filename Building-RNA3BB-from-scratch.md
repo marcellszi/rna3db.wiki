@@ -50,9 +50,9 @@ To attempt to find hits for those chains without significant hits, we rescan the
 ```sh
 $ scripts/get_nohits.py output/parse.json output/nohits.fasta output/cmscans/parse.tbl
 ```
-Then run cmscan again:
+Then run cmscan again (this time with the `--max` flag):
 ```sh
-$ cmscan -o output/cmscans/nohits.o --tbl output/cmscans/nohits.tbl data/Rfam.cm output/nohits.fasta
+$ cmscan --max -o output/cmscans/nohits.o --tbl output/cmscans/nohits.tbl data/Rfam.cm output/nohits.fasta
 ```
 > **Note:** Both of these scans are prohibitively slow to run on most consumer-grade hardware. We recommend running this step on a compute cluster. The latest homology search took 110 hours on a single Intel Xeon Platinum 8358
 processor with 32 cores.

@@ -28,8 +28,8 @@ $ python -m rna3db parse <input> <output>
 ```
 ### Options
 - `--nmr_resolution <float>`
-- Resolution to use for NMR structures.
-- **Default**: `float('inf')`
+    - Resolution to use for NMR structures.
+    - **Default**: `float('inf')`
 
 ## Filter
 Filter a JSON file based on various criteria.

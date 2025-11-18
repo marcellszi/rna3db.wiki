@@ -1,17 +1,7 @@
 If you wish to build your own version of RNA3DB from scratch, please follow the below steps carefully. 
 
 # Installation
-If you want to install and reproduce RNA3DB simply run:
-```sh
-$ git clone https://github.com/marcellszi/rna3db.git && cd rna3db
-$ python -m pip install -e .
-```
-We recommend Python 3.10.* for running RNA3DB.
-
-The following non-Python dependencies are also required to reproduce all steps:
-- [MMseqs2](https://github.com/soedinglab/mmseqs2)
-- [Infernal](http://eddylab.org/infernal/)
-
+Before starting, make sure you [installed RNA3DB](https://github.com/marcellszi/rna3db/wiki/Installation).
 
 # Downloading required data
 First, you must download the [mmCIF](https://en.wikipedia.org/wiki/Macromolecular_Crystallographic_Information_File) files to scan for RNAs. We scan all crystal structures in the [PDB](https://www.rcsb.org/) for RNA chains for our data set.

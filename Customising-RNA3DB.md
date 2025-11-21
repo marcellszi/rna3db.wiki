@@ -34,11 +34,11 @@ First, we start by running the filter step on the downloaded `filter.json` from 
 ```sh
 $ python rna3db filter --max_resolution 10.0 rna3db-jsons/parse.json output/filter.json 
 ```
-Now you have produced `output/filter.json`, which we can now use for the clustering step. Recall that we must perform all subsequent steps, even if we do not wish to customise the dataset further. So we must now run:
+Now we have produced `output/filter.json`, which we can use for the clustering step. Recall that we must perform all subsequent steps, even if we do not wish to customise the dataset further. So we must now run:
 ```sh
 $ python rna3db cluster output/filter.json output/cluster.json --tbl_dir rna3db-cmscans/
 ```
-The final step is to create a training/testing [split](https://github.com/marcellszi/rna3db/wiki/Command-line-help#split). This can be done by running,
+The final step is to create a training/testing [split](https://github.com/marcellszi/rna3db/wiki/Command-line-help#split). This can be done by running:
 ```sh
 $ python -m rna3db split output/cluster.json output/split.json
 ```

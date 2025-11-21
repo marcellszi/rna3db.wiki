@@ -38,7 +38,7 @@ Now you have produced `output/filter.json`, which we can now use for the cluster
 ```sh
 $ python rna3db cluster output/filter.json output/cluster.json --tbl_dir rna3db-cmscans/
 ```
-The final step is to create a training/testing [split](https://github.com/marcellszi/rna3db/wiki/Documentation#split). This can be done by running,
+The final step is to create a training/testing [split](https://github.com/marcellszi/rna3db/wiki/Command-line-help#split). This can be done by running,
 ```sh
 $ python -m rna3db split output/cluster.json output/split.json
 ```

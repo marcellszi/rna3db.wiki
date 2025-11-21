@@ -10,4 +10,4 @@ The following non-Python dependencies are also required to reproduce all steps:
 - [Infernal](http://eddylab.org/infernal/)
 
 > [!NOTE]
-Installation is only necessary if you wish to build your own version of RNA3DB, or customise the default options (e.g. create your own training/validation/testing splits). It is not necessary to install RNA3DB to begin using the data set. 
+> Installation is only necessary if you wish to [build your own version of RNA3DB](https://github.com/marcellszi/rna3db/wiki/Building-RNA3DB-from-scratc), or [customise the default options](https://github.com/marcellszi/rna3db/wiki/Customising-RNA3DB) (e.g. create your own training/validation/testing splits). It is not necessary to install RNA3DB to begin using the data set. 

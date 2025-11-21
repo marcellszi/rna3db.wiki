@@ -1,3 +1,5 @@
+This documentation provides details on the command-line arguments and options available in RNA3DB.
+
 # Table of Contents
 - [Command line](#command-line)
   - [General Usage](#general-usage)
@@ -6,9 +8,6 @@
   - [Cluster](#cluster)
   - [Split](#split)
 
-
-# Command line
-This documentation provides details on the command-line arguments and options available in RNA3DB.
 
 ## General Usage
 ```sh

@@ -16,10 +16,10 @@ You will need to start by downloading `rna3db-jsons.tar.gz` and `rna3db-cmscans.
 
 # Getting started
 The steps to run RNA3DB's pipeline to build the dataset are:
-1. [Parse](https://github.com/marcellszi/rna3db/wiki/Documentation#parse)
-2. [Filter](https://github.com/marcellszi/rna3db/wiki/Documentation#filter)
-3. [Cluster](https://github.com/marcellszi/rna3db/wiki/Documentation#cluster)
-4. [Split](https://github.com/marcellszi/rna3db/wiki/Documentation#split)
+1. [Parse](https://github.com/marcellszi/rna3db/wiki/Command-line-help#parse)
+2. [Filter](https://github.com/marcellszi/rna3db/wiki/Command-line-help#filter)
+3. [Cluster](https://github.com/marcellszi/rna3db/wiki/Command-line-help#cluster)
+4. [Split](https://github.com/marcellszi/rna3db/wiki/Command-line-help#split)
 
 If you wish to customise a specific step only, you will need to re-run all subsequent steps. For example, if you reduce the max resolution of included chains via the `--max_resolution` flag of the filter step, you will also need to re-run both the cluster and split steps.
 

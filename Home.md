@@ -13,7 +13,9 @@
 
 - **[Building RNA3DB from Scratch](Building-RNA3DB-from-scratch)**: A comprehensive guide on how to build the RNA3DB dataset from the ground up.
 
-- **[Documentation](Documentation)**: Detailed documentation of the command-line tools offered by RNA3DB for building custom datasets.
+- **[Command line help](Command-line-help)**: Detailed documentation of the command-line tools offered by RNA3DB for building custom datasets.
+
+- **[Installation](Installation)**: A guide on how to install RNA3DB.
 
 - **[Understanding the JSON Files](Understanding-the-JSON-files)**: Documentation of the JSON file format used in RNA3DB, guiding you through the information contained within these files and how to effectively utilize them in your projects.
 

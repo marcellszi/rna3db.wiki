@@ -1,7 +1,7 @@
 RNA3DB allows users to create custom datasets based on existing releases, without having to rebuild everything from scratch. 
 
 # Customising vs. Building from scratch
-If you wish to add structures that were not parsed as part of the latest release (e.g. unpublished or unreleased structures that were not in the PDB at the time we downloaded and parsed the data), you will need to [build RNA3DB from scratch](Building-RNA3DB-from-scratch.md). 
+If you wish to add structures that were not parsed as part of the latest release (e.g. unpublished or unreleased structures that were not in the PDB at the time we downloaded and parsed the data), you will need to [build RNA3DB from scratch](https://github.com/marcellszi/rna3db/wiki/Building-RNA3DB-from-scratch). 
 
 However, if you just wish to customise some options, such as set different filtering properties, experiment with E-value thresholds, or use a different training/testing split ratio, you can simply customise RNA3DB as described in this article.
 

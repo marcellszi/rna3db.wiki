@@ -15,6 +15,8 @@
 
 - **[Command line help](Command-line-help)**: Detailed documentation of the command-line tools offered by RNA3DB for building custom datasets.
 
+- **[Customising RNA3DB](Customising-RNA3DB)**: A comprehensive guide on how to customise (e.g. set different filtering properties, experiment with E-value thresholds, or use a different training/testing split ratio) an existing release of RNA3DB.
+
 - **[Installation](Installation)**: A guide on how to install RNA3DB.
 
 - **[Understanding the JSON Files](Understanding-the-JSON-files)**: Documentation of the JSON file format used in RNA3DB, guiding you through the information contained within these files and how to effectively utilize them in your projects.
